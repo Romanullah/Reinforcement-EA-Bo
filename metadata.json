@@ -1,0 +1,5 @@
+{
+  "name": "BTC AI Grid v9 Visualizer",
+  "description": "A real-time visual simulation of the BTC AI Grid v9 algorithm, featuring Auto-Optimization, Momentum Filtering, and Reinforcement Learning visualization.",
+  "requestFramePermissions": []
+}
